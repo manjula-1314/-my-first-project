@@ -1,0 +1,10 @@
+name = input("Enter student name: ")
+college = input("Enter college name: ")
+branch = input("Enter branch: ")
+year = input("Enter year: ")
+
+print("\n--- STUDENT DETAILS ---")
+print("Name:", name)
+print("College:", college)
+print("Branch:", branch)
+print("Year:", year)
