@@ -12,5 +12,4 @@ I am learning:
 
 This is my first GitHub project.
 
-My coding journey starts here!# -my-first-project
- My first GitHub project
+My coding journey starts here!
